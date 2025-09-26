@@ -1,0 +1,25 @@
+node_modules/
+
+dist/
+build/
+
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+.vscode/
+
+*.tmp
+*.swp
+
+.DS_Store  # macOS
+Thumbs.db  # Windows
+
+.env
+.env.*
+
+coverage/
+
+.next/        # Next.js
+.svelte-kit/  # SvelteKit
